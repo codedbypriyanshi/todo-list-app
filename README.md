@@ -67,7 +67,7 @@ Install these before you start:
 2. [MySQL](https://dev.mysql.com/downloads/) (MySQL Server + client)
 3. A code editor (e.g. VS Code)
 
-Verify installations:
+Verify installation:
 
 ```bash
 node -v
